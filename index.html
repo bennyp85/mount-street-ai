@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en-AU" data-font-size="normal" data-contrast="standard">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everyday AI — Mount Street Neighbourhood House</title>
+  <meta name="description" content="Practical tips, AI tools, plain-English news, and session guides for senior citizens at Mount Street Neighbourhood House, Glen Waverley.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Accessibility Toolbar -->
+  <div class="a11y-bar" role="region" aria-label="Reading comfort settings">
+    <div class="container a11y-bar__inner">
+      <span class="a11y-bar__label">Reading Comfort:</span>
+      <div class="a11y-bar__controls">
+        <div class="size-group" role="group" aria-label="Text size">
+          <button type="button" class="a11y-btn" data-set-size="normal" aria-pressed="true" title="Normal text size">
+            <span aria-hidden="true">A</span><span class="sr-only">Normal text size</span>
+          </button>
+          <button type="button" class="a11y-btn" data-set-size="large" aria-pressed="false" title="Large text size">
+            <span aria-hidden="true">A+</span><span class="sr-only">Large text size</span>
+          </button>
+          <button type="button" class="a11y-btn" data-set-size="xlarge" aria-pressed="false" title="Extra large text size">
+            <span aria-hidden="true">A++</span><span class="sr-only">Extra large text size</span>
+          </button>
+        </div>
+        <button type="button" class="a11y-btn a11y-btn--wide" id="contrast-toggle" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"></path>
+          </svg>
+          <span>High Contrast</span>
+        </button>
+        <button type="button" class="a11y-btn a11y-btn--wide" id="print-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 9V3h12v6"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="7"></rect>
+          </svg>
+          <span>Print Page</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <path d="M4 15L16 5L28 15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 13.5V26H24V13.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16 26V18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M16 18C16 15.8 18.2 14.5 20 14.8C19.8 16.8 18 18.2 16 18Z" fill="#E27D5B"/>
+            <path d="M16 19.5C16 17.5 13.9 16.3 12.2 16.6C12.4 18.5 14.1 19.8 16 19.5Z" fill="#E27D5B"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__title">Everyday AI</span>
+          <span class="brand__sub">Mount Street Neighbourhood House</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#tips">Tips &amp; Prompts</a>
+        <a href="#tools">AI Tools</a>
+        <a href="#news">AI News</a>
+        <a href="#sessions">Our Sessions</a>
+        <a href="#glossary">Glossary</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--hero">Mount Street Neighbourhood House · Glen Waverley</p>
+          <h1 class="hero__title">Everyday AI</h1>
+          <p class="hero__subtitle">Practical, hands-on tools, plain-English tips, and trusted AI news for our senior community.</p>
+          <span class="hero__rule" aria-hidden="true"></span>
+
+          <div class="hero__actions">
+            <a href="#prompt-builder" class="btn btn--warm">Try the Prompt Builder</a>
+            <a href="#tools" class="btn btn--ghost-light">Browse AI Tools</a>
+            <a href="#news" class="btn btn--ghost-light">Read AI News</a>
+          </div>
+        </div>
+
+        <aside class="hero__panel" aria-label="How we learn together">
+          <div class="motto-card">
+            <p class="motto-card__label">Our Guiding Motto</p>
+            <blockquote class="motto-card__quote">
+              “AI helped me <span class="blank-line">______</span>, but I was the one making the decision to <span class="blank-line">______</span>.”
+            </blockquote>
+            <p class="motto-card__path">Personal confidence → Intergenerational understanding → Informed citizen</p>
+          </div>
+
+          <ul class="hero-pillars">
+            <li>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22V12" stroke-linecap="round"/>
+                <path d="M12 12C12 8 15 5 19 5c0 4-3 7-7 7Z"/>
+                <path d="M12 14C12 10.5 9.2 8 5.5 8c0 3.5 2.7 6 6.5 6Z"/>
+              </svg>
+              <div>
+                <strong>Beginner Friendly</strong>
+                <span>No technical background required.</span>
+              </div>
+            </li>
+            <li>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="12" rx="2"/>
+                <path d="M2 20h20" stroke-linecap="round"/>
+              </svg>
+              <div>
+                <strong>Hands-On Practice</strong>
+                <span>Try real examples step by step.</span>
+              </div>
+            </li>
+            <li>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/>
+              </svg>
+              <div>
+                <strong>Open Questions</strong>
+                <span>Pause anytime to ask or share.</span>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 1: Tips & Prompt Workshop -->
+    <section id="tips" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Practical Habits</p>
+          <h2>Tips &amp; Prompt Workshop</h2>
+          <p class="section-intro">Simple routines that keep you confident, curious, and in control whenever you try an AI tool at home.</p>
+        </div>
+
+        <!-- 4-Step Flow Strip -->
+        <div class="flow-strip" aria-label="The four-step golden rule for using AI">
+          <div class="flow-strip__step">
+            <span class="flow-strip__num">01</span>
+            <strong>Ask</strong>
+            <span>Say what you need clearly</span>
+          </div>
+          <span class="flow-strip__arrow" aria-hidden="true">→</span>
+          <div class="flow-strip__step">
+            <span class="flow-strip__num">02</span>
+            <strong>Check</strong>
+            <span>Verify important facts</span>
+          </div>
+          <span class="flow-strip__arrow" aria-hidden="true">→</span>
+          <div class="flow-strip__step">
+            <span class="flow-strip__num">03</span>
+            <strong>Improve</strong>
+            <span>Refine or try again</span>
+          </div>
+          <span class="flow-strip__arrow" aria-hidden="true">→</span>
+          <div class="flow-strip__step">
+            <span class="flow-strip__num">04</span>
+            <strong>Use</strong>
+            <span>Make the final decision</span>
+          </div>
+        </div>
+
+        <div class="bda-strip">
+          <div class="bda-item">
+            <span class="bda-tag">Before</span>
+            <p>“Where might this be useful, and what should we be careful about?”</p>
+          </div>
+          <div class="bda-item">
+            <span class="bda-tag">During</span>
+            <p>“You can interrupt it, correct it, or ask it to try again.”</p>
+          </div>
+          <div class="bda-item">
+            <span class="bda-tag">After</span>
+            <p>“What did the tool do, and what did you decide?”</p>
+          </div>
+        </div>
+
+        <!-- Interactive Prompt Builder -->
+        <div id="prompt-builder" class="prompt-builder">
+          <div class="prompt-builder__head">
+            <div>
+              <p class="eyebrow">Session 1 Reusable Pattern</p>
+              <h3>Interactive Prompt Builder</h3>
+              <p>Pick a ready-made example from our sessions or type your own words. Then copy the prompt and paste it into Gemini, ChatGPT, or Kimi.</p>
+            </div>
+          </div>
+
+          <div class="preset-group" aria-label="Example prompt ideas">
+            <span class="preset-group__label">Try an example:</span>
+            <div id="prompt-presets" class="pill-row"></div>
+          </div>
+
+          <div class="prompt-builder__grid">
+            <div class="prompt-fields">
+              <div class="field">
+                <label for="prompt-goal">1. I want to…</label>
+                <textarea id="prompt-goal" rows="3" placeholder="e.g. write a warm message about visiting later this year"></textarea>
+              </div>
+              <div class="field">
+                <label for="prompt-audience">2. It is for…</label>
+                <textarea id="prompt-audience" rows="2" placeholder="e.g. my sister living overseas"></textarea>
+              </div>
+              <div class="field">
+                <label for="prompt-style">3. Please make it…</label>
+                <textarea id="prompt-style" rows="2" placeholder="e.g. warm, clear, and under 120 words"></textarea>
+              </div>
+            </div>
+
+            <div class="prompt-preview">
+              <p class="prompt-preview__label">Your Ready-to-Use Prompt</p>
+              <div id="prompt-output" class="prompt-preview__box" aria-live="polite"></div>
+              <p id="prompt-followup" class="prompt-preview__followup" hidden></p>
+              <div class="prompt-preview__actions">
+                <button type="button" id="copy-prompt-btn" class="btn btn--primary">Copy Prompt</button>
+                <button type="button" id="reset-prompt-btn" class="btn btn--secondary">Reset</button>
+              </div>
+              <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Smart Safety & Privacy Habits Highlight -->
+        <div class="safety-panel" aria-label="Smart safety and privacy habits">
+          <div class="safety-panel__head">
+            <p class="eyebrow eyebrow--warm">Stay Safe &amp; In Control</p>
+            <h3>Four Smart Habits Every Time You Use AI</h3>
+          </div>
+          <div class="safety-grid">
+            <article class="safety-card">
+              <h4>Strip Personal Details</h4>
+              <p>Remove full names, home addresses, Medicare or bank numbers before pasting real letters or statements.</p>
+            </article>
+            <article class="safety-card">
+              <h4>Always Double-Check</h4>
+              <p>Compare dates, dollar figures, and rules against the original document. Ask doctors or lawyers for real advice.</p>
+            </article>
+            <article class="safety-card">
+              <h4>Respect Consent</h4>
+              <p>Only upload your own photo for fun AI portraits, and always label AI-edited pictures before sharing them.</p>
+            </article>
+            <article class="safety-card">
+              <h4>3-Step Scam Shield</h4>
+              <p><strong>Slow down</strong> on urgent messages, <strong>verify independently</strong> via official numbers, and <strong>talk it over</strong> with someone you trust.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Filterable Everyday Tips -->
+        <div class="subsection-head">
+          <h3>Everyday Tips Library</h3>
+          <div class="filter-row" role="group" aria-label="Filter tips by topic">
+            <button type="button" class="filter-btn" data-tip-filter="all" aria-pressed="true">All Tips</button>
+            <button type="button" class="filter-btn" data-tip-filter="getting-started" aria-pressed="false">Getting Started</button>
+            <button type="button" class="filter-btn" data-tip-filter="documents" aria-pressed="false">Documents</button>
+            <button type="button" class="filter-btn" data-tip-filter="everyday-life" aria-pressed="false">Everyday Life</button>
+            <button type="button" class="filter-btn" data-tip-filter="staying-safe" aria-pressed="false">Staying Safe</button>
+          </div>
+        </div>
+        <p id="tips-count" class="results-count" aria-live="polite"></p>
+        <div id="tips-grid" class="card-grid card-grid--2"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: AI Tools Directory -->
+    <section id="tools" class="section section--stone">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Explore at Your Own Pace</p>
+          <h2>AI Tools Directory</h2>
+          <p class="section-intro">These are everyday products like anything else — try more than one, compare their style, and stick with the free tools that genuinely help you.</p>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter AI tools by category">
+          <button type="button" class="filter-btn" data-tool-filter="all" aria-pressed="true">All Tools</button>
+          <button type="button" class="filter-btn" data-tool-filter="chat" aria-pressed="false">Everyday Chat</button>
+          <button type="button" class="filter-btn" data-tool-filter="assistants" aria-pressed="false">Connected Apps</button>
+          <button type="button" class="filter-btn" data-tool-filter="creative" aria-pressed="false">Creative &amp; Fun</button>
+          <button type="button" class="filter-btn" data-tool-filter="safety" aria-pressed="false">Safety &amp; Learning</button>
+        </div>
+        <p id="tools-count" class="results-count" aria-live="polite"></p>
+
+        <div id="tools-grid" class="card-grid card-grid--2"></div>
+
+        <!-- Comparison Table -->
+        <div class="compare-block">
+          <div class="compare-block__head">
+            <p class="eyebrow">Session 1 Comparison</p>
+            <h3>Comparing Chat Apps: Gemini vs ChatGPT vs Kimi</h3>
+            <p>All three offer free options you can open straight in your web browser or install as a phone app.</p>
+          </div>
+
+          <div class="table-wrap" role="region" aria-label="Comparison table for Gemini, ChatGPT, and Kimi" tabindex="0">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">App</th>
+                  <th scope="col">Best For</th>
+                  <th scope="col">Free Version</th>
+                  <th scope="col">Connected Apps</th>
+                  <th scope="col">Standout Feature</th>
+                </tr>
+              </thead>
+              <tbody id="comparison-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="questions-box">
+            <h4>Questions to Ask Yourself When Comparing</h4>
+            <ul id="homework-questions"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: AI News & Plain-English Explainers -->
+    <section id="news" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Informed Citizens</p>
+          <h2>AI News &amp; Plain-English Explainers</h2>
+          <p class="section-intro">Recent Australian updates, scam alerts, and answers to the big questions our group has asked — viewed through three lenses: <strong>Me</strong>, <strong>Younger Generations</strong>, and <strong>Society</strong>.</p>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter AI news by topic">
+          <button type="button" class="filter-btn" data-news-filter="all" aria-pressed="true">All News</button>
+          <button type="button" class="filter-btn" data-news-filter="scam-alerts" aria-pressed="false">Scam Alerts</button>
+          <button type="button" class="filter-btn" data-news-filter="data-centres" aria-pressed="false">Data Centres &amp; Policy</button>
+          <button type="button" class="filter-btn" data-news-filter="digital-literacy" aria-pressed="false">Digital Literacy</button>
+          <button type="button" class="filter-btn" data-news-filter="everyday-ai" aria-pressed="false">Everyday AI</button>
+        </div>
+        <p id="news-count" class="results-count" aria-live="polite"></p>
+
+        <div id="news-list" class="news-list"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Our Sessions -->
+    <section id="sessions" class="section section--stone">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Mount Street Neighbourhood House</p>
+          <h2>Our Sessions &amp; Workshop Guides</h2>
+          <p class="section-intro">Everything we covered in Session 1, Session 2, and our Four Practical Explorations — all in one easy place to revisit anytime.</p>
+        </div>
+
+        <div class="tablist" role="tablist" aria-label="Session recaps">
+          <button type="button" class="tab-btn" role="tab" id="tab-session1" aria-selected="true" aria-controls="panel-session1" data-session-tab="session1">
+            Session 1: Getting Started
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-session2" aria-selected="false" aria-controls="panel-session2" data-session-tab="session2" tabindex="-1">
+            Session 2: Going Further
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-workshop" aria-selected="false" aria-controls="panel-workshop" data-session-tab="workshop" tabindex="-1">
+            Hands-On Workshop Guide
+          </button>
+        </div>
+
+        <div id="panel-session1" class="session-panel" role="tabpanel" aria-labelledby="tab-session1"></div>
+        <div id="panel-session2" class="session-panel" role="tabpanel" aria-labelledby="tab-session2" hidden></div>
+        <div id="panel-workshop" class="session-panel" role="tabpanel" aria-labelledby="tab-workshop" hidden></div>
+
+        <aside class="looking-ahead" aria-label="Looking ahead to Term 1, 2027">
+          <div>
+            <p class="eyebrow eyebrow--hero">Looking Ahead · Term 1, 2027</p>
+            <h3>A Potential Weekly AI Social Meetup</h3>
+            <p>Based on the warm interest from our first two sessions, we are exploring a relaxed weekly AI social meetup and class at Mount Street Neighbourhood House in Term 1, 2027. Drop by the office or chat with us at the next session to share topics you would love to try.</p>
+          </div>
+          <a href="https://msnh.org.au" target="_blank" rel="noopener noreferrer" class="btn btn--warm">Visit msnh.org.au</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 5: Plain-English Glossary -->
+    <section id="glossary" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">No Jargon Allowed</p>
+          <h2>Plain-English AI Glossary</h2>
+          <p class="section-intro">Quick, everyday definitions for the words that pop up most often in the news and in our sessions.</p>
+        </div>
+        <dl id="glossary-grid" class="glossary-grid"></dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <h2 class="site-footer__title">Mount Street Neighbourhood House</h2>
+        <p>Everyday AI — tips, tools, and trusted news prepared for our senior members and community learners.</p>
+        <address class="footer-address">
+          6 Mount Street, Glen Waverley VIC 3150<br>
+          Phone: <a href="tel:0398038706">(03) 9803 8706</a><br>
+          Office Hours: Monday to Friday, 9:00 am – 3:00 pm<br>
+          Website: <a href="https://msnh.org.au" target="_blank" rel="noopener noreferrer">msnh.org.au</a>
+        </address>
+      </div>
+
+      <div>
+        <h3 class="site-footer__heading">On This Page</h3>
+        <ul class="footer-links">
+          <li><a href="#tips">Tips &amp; Prompt Builder</a></li>
+          <li><a href="#tools">AI Tools Directory</a></li>
+          <li><a href="#news">AI News &amp; Explainers</a></li>
+          <li><a href="#sessions">Session Recaps</a></li>
+          <li><a href="#glossary">Plain-English Glossary</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="site-footer__heading">Helpful Australian Links</h3>
+        <ul class="footer-links">
+          <li><a href="https://beconnected.esafety.gov.au" target="_blank" rel="noopener noreferrer">Be Connected (Free Learning)</a></li>
+          <li><a href="https://www.scamwatch.gov.au" target="_blank" rel="noopener noreferrer">Scamwatch (Report Scams)</a></li>
+          <li><a href="https://www.esafety.gov.au" target="_blank" rel="noopener noreferrer">eSafety Commissioner</a></li>
+          <li><a href="https://github.com/bennyp85/mount-street-ai" target="_blank" rel="noopener noreferrer">Site Source on GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>Made with care for the Mount Street Everyday AI community. Content is for general learning and does not replace medical, legal, or financial advice.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
